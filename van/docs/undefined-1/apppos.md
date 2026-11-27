@@ -5,9 +5,9 @@ icon: '4'
 # 블루투스 모바일결제기 연동 방법 (APPPOS)
 
 {% hint style="info" %}
-&#x20;NM-1000,2000,200BLE 모델 특이사항\
-&#x20;리더기 설정 시 블루투스 비밀번호 넣으라고 나올 때 단말기 뒷 편 스티커로 붙어있는\
-&#x20; <mark style="color:orange;">**기기번호 중 뒤에서 6자리**</mark> 입력
+NM-1000,2000,200BLE 모델 특이사항\
+리더기 설정 시 블루투스 비밀번호 넣으라고 나올 때 단말기 뒷 편 스티커로 붙어있는\
+<mark style="color:orange;">**기기번호 중 뒤에서 6자리**</mark> 입력
 {% endhint %}
 
 ### <mark style="background-color:blue;">APP POS 블루투스 모바일 가맹점 다운로드</mark>
@@ -40,7 +40,7 @@ icon: '4'
 
 <summary>우측 상단 = 클릭 후 환경 설정 → 리더기 설정 → 다른 단말기 선택 후 ( 해당 기종 선택 ) 저장→ 리더기 연결</summary>
 
-<figure><img src="../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
 
@@ -88,7 +88,7 @@ icon: '4'
 
 4. 거래내역 취소 선택 - IC 카드 Insert
 
-<figure><img src="../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -96,10 +96,10 @@ icon: '4'
 
 <summary>영수증 발송 방법 (프린터 출력기능 없는 리더기 사용 시 )</summary>
 
-1. 영수증 발송 SMS/이메일   \
+1. 영수증 발송 SMS/이메일\
    -결제 성공 후 SMS/이메일 전송 선택
 
-<figure><img src="../.gitbook/assets/image (91).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
 
 2. SMS 전송 선택 시 - 영수증 수신자 번호 입력
 

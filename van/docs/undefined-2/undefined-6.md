@@ -7,14 +7,22 @@ icon: '8'
 ### ️ ☑️ 무선단말기 / 라우터 신청 시 주의사항
 
 1. 접수시간은 09:00 \~ 15:00까지\
-   <mark style="color:red;">⁜ 1차 팩스(0507-351-2200)로 먼저 접수 후 2차부터  메일접수 가능</mark>
+   <mark style="color:red;">⁜ 1차 팩스(0507-351-2200)로 먼저 접수 후 2차부터 메일접수 가능</mark>
 2. 보안서류와 당일 개통 취소는 15시까지만 접수 가능\
    \* 엔터코인즈는 17시까지 가능
 3. 15시 이후 접수되는서류는 개인정보 보호로 인해 폐기 예정
 
-***
+### ️ ☑️ 무선단말기 / 라우터 신청서 다운로드
 
-### ☑️ 신청서 작성 방법
+
+
+{% file src="../.gitbook/assets/KT무선단말기 (1).zip" %}
+
+{% file src="../.gitbook/assets/SKT무선단말기.zip" %}
+
+{% file src="../.gitbook/assets/02. 라우터.zip" %}
+
+### &#x20;☑️ 신청서 작성 방법
 
 \[공통]
 
@@ -120,9 +128,7 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-<figure><img src="../.gitbook/assets/image (211).png" alt="" width="407"><figcaption></figcaption></figure>
-
-
+<figure><img src="../.gitbook/assets/image (210).png" alt="" width="407"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -233,14 +239,14 @@ icon: '8'
 <mark style="color:red;">⁜ 모든 위임장은 대리인의 신분증도 첨부</mark>
 
 * 자동이체 신청 동의서\
-  본인 요금을 타인이 납부할  경우 작성하는 자동이체 신청 동의서
+  본인 요금을 타인이 납부할 경우 작성하는 자동이체 신청 동의서
 
 <figure><img src="../.gitbook/assets/image (218).png" alt=""><figcaption></figcaption></figure>
 
 * 위임장\
   직원을 대리인으로 지정하는 경우 작성하는 위임장
 
-<figure><img src="../.gitbook/assets/image (220).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (219).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -305,8 +311,6 @@ icon: '8'
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
 <figure><img src="../.gitbook/assets/image (228).png" alt="" width="455"><figcaption></figcaption></figure>
-
-
 {% endstep %}
 
 {% step %}
@@ -345,8 +349,6 @@ icon: '8'
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
 <figure><img src="../.gitbook/assets/image (232).png" alt="" width="455"><figcaption></figcaption></figure>
-
-
 {% endstep %}
 
 {% step %}
@@ -420,7 +422,7 @@ icon: '8'
 {% step %}
 ### 해지 신청서
 
-<figure><img src="../.gitbook/assets/image (247).png" alt="" width="442"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (246).png" alt="" width="442"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -487,8 +489,6 @@ icon: '8'
 ### 표지
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
-
-
 
 <figure><img src="../.gitbook/assets/image (319).png" alt="" width="453"><figcaption></figcaption></figure>
 {% endstep %}
@@ -586,7 +586,7 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-<figure><img src="../.gitbook/assets/image (317).png" alt="" width="441"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (316).png" alt="" width="441"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -668,7 +668,7 @@ icon: '8'
 
 <figure><img src="../.gitbook/assets/image (273).png" alt="" width="440"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (275).png" alt="" width="437"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (274).png" alt="" width="437"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -680,7 +680,7 @@ icon: '8'
 
 * 라우터를 개통할 경우 작성하는 신청서
 * 개통 후 수령하는 방식으로 신규개통 시 모델명과모뎀번호는 기재 안해도 됨.\
-  [<mark style="color:red;">⁜  중고라우터를 개통할 경우 모뎀번호 기재 요망</mark>](#user-content-fn-1)[^1]
+  <mark style="color:red;">⁜ 중고라우터를 개통할 경우 모뎀번호 기재 요망</mark>
 
 {% stepper %}
 {% step %}
@@ -702,7 +702,7 @@ icon: '8'
 
 <figure><img src="../.gitbook/assets/image (273).png" alt="" width="440"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (275).png" alt="" width="437"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (274).png" alt="" width="437"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -751,8 +751,6 @@ icon: '8'
 ### 표지
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
-
-
 
 <figure><img src="../.gitbook/assets/image (276).png" alt="" width="442"><figcaption></figcaption></figure>
 {% endstep %}
@@ -858,8 +856,6 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-
-
 <figure><img src="../.gitbook/assets/image (276).png" alt="" width="442"><figcaption></figcaption></figure>
 {% endstep %}
 
@@ -876,15 +872,13 @@ icon: '8'
 
 <summary>해지신청서(단말기)</summary>
 
-* 단말기 해지 시 작성하는  신청서
+* 단말기 해지 시 작성하는 신청서
 
 {% stepper %}
 {% step %}
 ### 표지(각 해당하는 곳에 표시)
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
-
-
 
 <figure><img src="../.gitbook/assets/image (271).png" alt="" width="428"><figcaption></figcaption></figure>
 {% endstep %}
@@ -902,7 +896,7 @@ icon: '8'
 
 <summary>해지신청서(라우터)</summary>
 
-* &#x20;라우터해지 시 작성하는 신청서
+* 라우터해지 시 작성하는 신청서
 
 {% stepper %}
 {% step %}
@@ -910,15 +904,13 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-
-
 <figure><img src="../.gitbook/assets/image (276).png" alt="" width="442"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### 해지 신청서
 
-<figure><img src="../.gitbook/assets/image (291).png" alt="" width="443"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (290).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -934,7 +926,7 @@ icon: '8'
 
 * 라우터를 개통할 경우 작성하는 신청서
 * 개통 후 수령하는 방식으로 신규개통 시 모델명과모뎀번호는 기재 안해도 됨.\
-  [<mark style="color:red;">⁜  중고라우터를 개통할 경우 모뎀번호 기재 요망</mark>](#user-content-fn-1)[^1]
+  <mark style="color:red;">⁜ 중고라우터를 개통할 경우 모뎀번호 기재 요망</mark>
 
 {% stepper %}
 {% step %}
@@ -960,7 +952,7 @@ icon: '8'
 
 <figure><img src="../.gitbook/assets/image (295).png" alt="" width="435"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (298).png" alt="" width="443"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (296).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -1072,13 +1064,13 @@ icon: '8'
 ▶ KT
 
 * 이스톰 (NPM-4000K, NF-1100K, J7000) : 070-4313-3651 / cui\_0823@estorm.co.kr\
-  &#x20;<mark style="color:blue;">※ 이스톰 통화 연결 불가 시 1577-5399로 부탁드립니다.</mark>&#x20;
+  <mark style="color:blue;">※ 이스톰 통화 연결 불가 시 1577-5399로 부탁드립니다.</mark>
 * 엔터코인즈 (ZA-1000K, NPM-2000K) : 070-5159-2589 / ent01478@hanmail.net
 
 ▶ SKT
 
 * 나무소프트 (NF-1100S, J7000S, SKT 라우터) : 070-4313-3631 / cui\_0823@estorm.co.kr
-* 오케이포스 (NPM-2000S, NPM-3000S, NF-2100S, MS-1000M) : \
+* 오케이포스 (NPM-2000S, NPM-3000S, NF-2100S, MS-1000M) :\
   02-6286-5088, 02-6286-5096 / open@okpos.co.kr
 
 ▶ LG
@@ -1091,9 +1083,9 @@ icon: '8'
 
 <summary>A/S(제조사) 연락처 및 주소</summary>
 
-▶ (주)조아전자&#x20;
+▶ (주)조아전자
 
-제조단말기 : ZA-1000K,  NPM-2000K, NPM-2000S
+제조단말기 : ZA-1000K, NPM-2000K, NPM-2000S
 
 주소: 경기도 안양시 만안구 전파로 53, 본관 201호
 
@@ -1127,7 +1119,7 @@ icon: '8'
 
 제조 라우터 : TC-700SM
 
-주소 : 경기도 성남시 분당구 판교로 253, C동 1층 101호 (삼평동, 판교이노밸리) 텔라딘&#x20;
+주소 : 경기도 성남시 분당구 판교로 253, C동 1층 101호 (삼평동, 판교이노밸리) 텔라딘
 
 연락처 : 031-707-0741
 
@@ -1137,9 +1129,9 @@ icon: '8'
 
 ▶ 씨앤에스링크
 
-제조 라우터 :  CNR-L1000
+제조 라우터 : CNR-L1000
 
-주소 : 경기도 성남시 중원구 갈마치로288번길 14 A동 1213호(상대원,  중앙인더스피아2아파트형공장)&#x20;
+주소 : 경기도 성남시 중원구 갈마치로288번길 14 A동 1213호(상대원, 중앙인더스피아2아파트형공장)
 
 연락처 : 1600-0719
 
@@ -1167,13 +1159,11 @@ icon: '8'
 
 <mark style="color:red;">⁜ 라우터 기종은 TC-700SM에서 LT-5로 변경되었으며, TC-700SM 기종의 유심은 나노 유심, LT-5는 M2M유심 입니다.</mark>
 
-<figure><img src="../.gitbook/assets/image (308).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (307).png" alt=""><figcaption></figcaption></figure>
 
-1. NF-1100K \
+1. NF-1100K\
    대리점 방문하여 초기화 필수
 2. NF-1100S, NF-2100S\
    대리점 방문하여 재사용 처리 필수
 
 </details>
-
-[^1]: 

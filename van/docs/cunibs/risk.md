@@ -6,12 +6,12 @@ icon: '3'
 
 {% hint style="info" %}
 **※** <mark style="color:red;">**RISK 관리란?**</mark>\
-&#x20;    가맹점이 정상적으로 <mark style="color:red;">카드 승인 및 입금</mark> 받을 수 있도록 CUNIBS에 올바른 가맹정보를 등록하고,\
-&#x20;    **주기적으로 관리**하는 업무
+가맹점이 정상적으로 <mark style="color:red;">카드 승인 및 입금</mark> 받을 수 있도록 CUNIBS에 올바른 가맹정보를 등록하고,\
+**주기적으로 관리**하는 업무
 
-**※  &#x20;**<mark style="color:red;">**RISK 관리를 하지 않으면?**</mark>\
-&#x20;    카드 승인 거절 혹은 승인이 되더라도 입금이 누락되어 가맹점이 <mark style="color:red;">손해를 보게 됨</mark>\
-&#x20;    (거래 미청구건은 3개월 뒤 카드사가 <mark style="color:red;">거래 취소</mark>함)
+**※&#x20;**<mark style="color:red;">**RISK 관리를 하지 않으면?**</mark>\
+카드 승인 거절 혹은 승인이 되더라도 입금이 누락되어 가맹점이 <mark style="color:red;">손해를 보게 됨</mark>\
+(거래 미청구건은 3개월 뒤 카드사가 <mark style="color:red;">거래 취소</mark>함)
 {% endhint %}
 
 ***
@@ -132,9 +132,9 @@ icon: '3'
 * <mark style="color:blue;">처리방법 1. (가맹점 번호를 받을 수 없는 상황이라면) 전표를 BC 카드로 직접 매입</mark>
 * 5만원 미만 거래 보관전표& 거래전표 출력 "비정상매출표 접수 확인서" 작성 매입
 * 5만원 이상 거래 보관전표& 서명, 거래전표 출력 "비정상매출표 접수 확인서+확약서(카드사에서 받음)" 작성 매입
-* <mark style="color:blue;">처리방법 2.</mark>&#x20;
+* <mark style="color:blue;">처리방법 2.</mark>
 
-&#x20;     정상 가맹번호를 \[2100]가맹점 등록수정에 등록, 자동이체 개시한 후 익 영업일에 \[4100] 통합매입누락관리에서 청구처리
+정상 가맹번호를 \[2100]가맹점 등록수정에 등록, 자동이체 개시한 후 익 영업일에 \[4100] 통합매입누락관리에서 청구처리
 
 * 입금 누락 등의 사유로 원치 않을 시 NVAN - 가맹점관리 - 공동망 승인거절 확약서 접수해주세요 (단, 삼성카드의 경우 별도의 자체망을 쓰기 때문에 공동승인여부가 \[N]이라도 공동승인 되는 경우가 드물게 있습니다.)
 
@@ -150,28 +150,24 @@ icon: '3'
 
 * <mark style="color:red;">**서명패드 미설치 가맹점은**</mark> 키인 승인 **금액 별로 CUNIBS 에서 별도로 처리**를 해주셔야 입금 받으실 수 있습니다.
 
-#### &#x20; <mark style="background-color:red;">**※ 가맹점에 서명패드를 설치하시면 별도 처리 없이 자동으로 입금됩니다 ※**</mark>
-
-
+#### <mark style="background-color:red;">**※ 가맹점에 서명패드를 설치하시면 별도 처리 없이 자동으로 입금됩니다 ※**</mark>
 
 1\) **5만원 이하:** 자동으로 청구되기 때문에 별도 처리 필요 없이 입금
 
-2\) **5만원 초과\~300만원 이하:** CUNIBS \[4100] 통합매입누락관리 미처리건 -  \[청구]버튼을 누르시면  3\~5영업일 이후 입금
+2\) **5만원 초과\~300만원 이하:** CUNIBS \[4100] 통합매입누락관리 미처리건 - \[청구]버튼을 누르시면 3\~5영업일 이후 입금
 
 3\) **300만원 초과:** \[4500] 정보변경 관리 화면에 거래 청구 요청\
-&#x20;   <mark style="color:red;">**단, \[4500]정보변경관리에 1000만원까지 자동청구한도 증액 신청**</mark>
+<mark style="color:red;">**단, \[4500]정보변경관리에 1000만원까지 자동청구한도 증액 신청**</mark>
 
 <figure><img src="../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
 
 ***
 
-&#x20;<mark style="color:blue;">**1. 키인 거래 청구 요청**</mark>&#x20;
+<mark style="color:blue;">**1. 키인 거래 청구 요청**</mark>
 
-<figure><img src="../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
 
-
-
-&#x20;<mark style="color:blue;">**2. 키인 자동청구 한도 증액**</mark>
+<mark style="color:blue;">**2. 키인 자동청구 한도 증액**</mark>
 
 <figure><img src="../.gitbook/assets/image (329).png" alt=""><figcaption></figcaption></figure>
 
@@ -191,20 +187,20 @@ icon: '3'
 
 <mark style="color:blue;">사유별 처리방법</mark>
 
-* <mark style="color:blue;">① 매입불가/해지/정지중인 가맹점</mark>&#x20;
+* <mark style="color:blue;">① 매입불가/해지/정지중인 가맹점</mark>
 
-&#x20;       **- 처리방법1:** 가맹점번호 정상여부 확인 후 재개시, 익 영업일에 \[4110]에서 \[수정]→\[등록]\
-&#x20;         ※\[재청구] 버튼은 기존 가맹번호로 카드사에 청구됨&#x20;
+**- 처리방법1:** 가맹점번호 정상여부 확인 후 재개시, 익 영업일에 \[4110]에서 \[수정]→\[등록]\
+※\[재청구] 버튼은 기존 가맹번호로 카드사에 청구됨
 
-&#x20;       **- 처리방법2:** 가맹점번호 정상여부 확인 후 전표를 카드사로 매입
+**- 처리방법2:** 가맹점번호 정상여부 확인 후 전표를 카드사로 매입
 
-* <mark style="color:blue;">② 제시기일 경과:</mark>&#x20;
+* <mark style="color:blue;">② 제시기일 경과:</mark>
 
-&#x20;        매입사로 전표 매입 (해외카드는 제시기일 최소5일이므로 카드사에서 처리 안해줄 수도 있음)
+매입사로 전표 매입 (해외카드는 제시기일 최소5일이므로 카드사에서 처리 안해줄 수도 있음)
 
-* <mark style="color:red;">※</mark> <mark style="color:red;"></mark><mark style="color:red;">**처리 제외건은 처리가 필요 없는 건**</mark>입니다. 조회 시 처리대상을 꼭 처리대상으로 놓아주세요
+* <mark style="color:red;">※</mark> <mark style="color:red;">**처리 제외건은 처리가 필요 없는 건**</mark>입니다. 조회 시 처리대상을 꼭 처리대상으로 놓아주세요
 
-<figure><img src="../.gitbook/assets/image (158).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (156).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -219,13 +215,12 @@ icon: '3'
 <mark style="color:blue;">처리방법</mark>
 
 * 압인→ 승인 → 청구
-* <mark style="color:blue;">①</mark> <mark style="color:blue;"></mark><mark style="color:blue;">**압인전표 작성**</mark> (매입사에서 전표 양식 제공)&#x20;
+* <mark style="color:blue;">①</mark> <mark style="color:blue;">**압인전표 작성**</mark> (매입사에서 전표 양식 제공)
 
-&#x20;     <mark style="color:blue;">②</mark> <mark style="color:blue;"></mark><mark style="color:blue;">**승인**</mark>**:** 카드사에 전화하여 ARS로 8자리 승인번호 받기 (압인전표에 기재)&#x20;
+<mark style="color:blue;">②</mark> <mark style="color:blue;">**승인**</mark>**:** 카드사에 전화하여 ARS로 8자리 승인번호 받기 (압인전표에 기재)
 
-&#x20;     <mark style="color:blue;">③</mark> <mark style="color:blue;"></mark><mark style="color:blue;">**청구**</mark>**:** 압인전표를 매입사로 제출. 단, 각 지점별로 매입업무 수행 여부를 전화로 반드시 확인 후 방문
+<mark style="color:blue;">③</mark> <mark style="color:blue;">**청구**</mark>**:** 압인전표를 매입사로 제출. 단, 각 지점별로 매입업무 수행 여부를 전화로 반드시 확인 후 방문
 
-<figure><img src="../.gitbook/assets/image (160).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (159).png" alt=""><figcaption></figcaption></figure>
 
 </details>
-
