@@ -41,3 +41,46 @@ icon: '5'
 </details>
 
 **※ NK-2500 멀티패드는 PC 또는 POS와 "통합(RJ11) to POS Y자 케이블"로 NK-2500QN 연결 (PC 연결 시 USB TO 시리얼 젠더 필요)**
+
+
+☑️ 모델별 펌웨어 수정이력 (신규 펌웨어 배포 안내, 26.11.05 기준)
+
+<details>
+
+<summary>MIT</summary>
+
+{% file src="../.gitbook/assets/펌웨어수정이력_MIT_261105.pdf" %}
+
+</details>
+
+<details>
+
+<summary>NC</summary>
+
+{% file src="../.gitbook/assets/펌웨어수정이력_NC_261105.pdf" %}
+
+</details>
+
+<details>
+
+<summary>NPC</summary>
+
+{% file src="../.gitbook/assets/펌웨어수정이력_NPC_261105.pdf" %}
+
+</details>
+
+<details>
+
+<summary>무선</summary>
+
+{% file src="../.gitbook/assets/펌웨어수정이력_무선_261105.pdf" %}
+
+</details>
+
+<details>
+
+<summary>기타</summary>
+
+{% file src="../.gitbook/assets/펌웨어수정이력_기타_261105.pdf" %}
+
+</details>
