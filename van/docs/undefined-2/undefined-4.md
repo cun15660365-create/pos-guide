@@ -32,6 +32,14 @@ CUNIBS \[5200] 무선단말기 개통 및 관리 화면에서 개통이력 조�
 
 ***
 
+### ☑️ 프린트 커버 여는 방법
+
+* NPM-2000K / NPM-3000S / NPM-4000K : **OPEN**이 기재되어 있는 부분을 손가락을 넣은 후 들어 올려 열어주세요.
+
+<figure><img src="../.gitbook/assets/NPM_프린트커버_열기.gif" alt="" width="324"><figcaption></figcaption></figure>
+
+***
+
 ## ☑️ 자주 묻는 질문 Q\&A
 
 <details>
