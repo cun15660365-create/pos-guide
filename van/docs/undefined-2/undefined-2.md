@@ -26,7 +26,9 @@ icon: '3'
 
 메인화면에서 숫자7번-카드번호, 유효기간 입력-판매금액 입력-결제영수증 확인 (일부 기종은 \[승인]버튼)
 
-### ⭐<mark style="color:red;">키인 승인 청구 방법</mark>⭐
+<details>
+
+<summary>⭐<mark style="color:red;"><strong>키인 승인 청구 방법</strong></mark>⭐</summary>
 
 * #### <mark style="background-color:red;">**※ 가맹점에 서명패드를 설치하시면 별도 처리 없이 자동으로 입금됩니다 ※**</mark>
 * <mark style="color:red;">**서명패드 미설치 가맹점은**</mark> 키인 승인 **금액 별로 CUNIBS 에서 별도로 처리**를 해주셔야 입금 받으실 수 있습니다
@@ -66,6 +68,8 @@ icon: '3'
 \[4500] 정보변경관리 – 등록 버튼- 기타 열기 (추후 요청 유형 추가 예정)
 
 <figure><img src="../.gitbook/assets/image (352).png" alt=""><figcaption></figcaption></figure>
+
+</details>
 
 ### 자주 묻는 질문 Q\&A
 
