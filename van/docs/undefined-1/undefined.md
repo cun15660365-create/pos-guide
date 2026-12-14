@@ -51,3 +51,15 @@ icon: '1'
 <figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
 </details>
+
+<details>
+
+<summary>WIFI 연결 시 필요 부품</summary>
+
+💡 **WIFI 연결 시 별도 부품(USB 무선랜 어댑터)이 필요합니다. 시중에서 구매하여 연결해야 합니다.**
+
+* 제품명 : **TP-Link (티피링크) TL-WN725N**
+
+<figure><img src="../.gitbook/assets/TL-WN725N.png" alt=""><figcaption></figcaption></figure>
+
+</details>
