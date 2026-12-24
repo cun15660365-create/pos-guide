@@ -14,15 +14,13 @@ icon: '8'
 
 ### ️ ☑️ 무선단말기 / 라우터 신청서 다운로드
 
-
-
-{% file src="../.gitbook/assets/KT무선단말기 (1).zip" %}
-
 {% file src="../.gitbook/assets/SKT무선단말기.zip" %}
+
+{% file src="../.gitbook/assets/KT무선단말기 (2).zip" %}
 
 {% file src="../.gitbook/assets/02. 라우터.zip" %}
 
-### &#x20;☑️ 신청서 작성 방법
+### ☑️ 신청서 작성 방법
 
 \[공통]
 
@@ -266,33 +264,33 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-<figure><img src="../.gitbook/assets/image (221).png" alt="" width="435"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image.png" alt="" width="440"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### KT 서비스 신청서
 
-<figure><img src="../.gitbook/assets/image (222).png" alt="" width="439"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1).png" alt="" width="444"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### KT 무선 신청서
 
-<figure><img src="../.gitbook/assets/image (223).png" alt="" width="444"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### 개인정보 및 개인위치정보 활용 동의서 1\~2
 
-<figure><img src="../.gitbook/assets/image (224).png" alt="" width="443"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3).png" alt="" width="445"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (225).png" alt="" width="442"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### KT 무선지원금\_단말지원금
 
-<figure><img src="../.gitbook/assets/image (226).png" alt="" width="440"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (5).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -302,7 +300,7 @@ icon: '8'
 
 <summary>중고신규신청서</summary>
 
-* 개통한 이력이 있는무선단말기를 개통할 경우 작성하는 신청서
+* 개통한 이력이 있는 무선단말기를 개통할 경우 작성하는 신청서
 
 {% stepper %}
 {% step %}
@@ -310,27 +308,27 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-<figure><img src="../.gitbook/assets/image (228).png" alt="" width="455"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### KT 서비스 신청서
 
-<figure><img src="../.gitbook/assets/image (230).png" alt="" width="457"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (8).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### KT 무선 신청서
 
-<figure><img src="../.gitbook/assets/image (231).png" alt="" width="458"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (9).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### 개인정보 및 개인위치정보 활용 동의서 1\~2
 
-<figure><img src="../.gitbook/assets/image (235).png" alt="" width="457"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3).png" alt="" width="445"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (236).png" alt="" width="453"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4).png" alt="" width="443"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -348,27 +346,29 @@ icon: '8'
 
 <mark style="color:red;">⁜ 대리점 연락처는 담당자님의 휴대폰번호로 기재(서류 미비 및 처리 완료 문자 안내용)</mark>
 
-<figure><img src="../.gitbook/assets/image (232).png" alt="" width="455"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (10).png" alt="" width="444"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### KT 서비스 신청서
+### KT 서비스 신청서 1\~2
 
-<figure><img src="../.gitbook/assets/image (233).png" alt="" width="455"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11).png" alt="" width="443"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (12).png" alt="" width="444"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### KT 무선 신청서
 
-<figure><img src="../.gitbook/assets/image (234).png" alt="" width="457"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (18).png" alt="" width="445"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### 개인정보 및 개인위치정보 활용 동의서 1\~2
 
-<figure><img src="../.gitbook/assets/image (237).png" alt="" width="448"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (20).png" alt="" width="443"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (238).png" alt="" width="452"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (21).png" alt="" width="441"><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
