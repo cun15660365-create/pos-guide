@@ -36,6 +36,7 @@
   * [단말기 다중사업자 다운로드 방법](undefined-2/undefined-5.md)
   * [무선단말기 / 라우터 개통 신청](undefined-2/undefined-6.md)
   * [단말기 기종별 문자 입력방법](undefined-2/undefined-7.md)
+  * [단말기 AS방법](undefined-2/as.md)
 * [양식지](forms/README.md)
   * [POS 유지보수 신규/해지 신청서](forms/pos.md)
 * [유관기관연락처](undefined-3.md)
